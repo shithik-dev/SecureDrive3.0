@@ -1,0 +1,27 @@
+{
+  "name": "secure-drive-blockchain",
+  "version": "0.0.1",
+  "description": "Smart contracts for Secure Drive 3.0",
+  "private": true,
+  "scripts": {
+    "compile": "truffle compile",
+    "migrate": "truffle migrate --network development",
+    "migrate:reset": "truffle migrate --reset --network development",
+    "test": "truffle test"
+  },
+  "keywords": [
+    "secure-drive",
+    "truffle",
+    "ethereum",
+    "ganache"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "truffle": "^5.11.5"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  }
+}

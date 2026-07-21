@@ -255,25 +255,6 @@ View / Verify / Download
 
 ---
 
-## 📸 Screenshots
-
-Add screenshots here.
-
-```
-Home Page
-
-Login
-
-Dashboard
-
-Upload File
-
-File List
-
-MetaMask Connection
-```
-
----
 
 ## 📈 Future Enhancements
 
@@ -311,34 +292,8 @@ npm start
 
 ---
 
-## 🤝 Contributing
-
-Contributions are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-
-```bash
-git checkout -b feature/new-feature
-```
-
-3. Commit your changes.
-
-```bash
-git commit -m "Add new feature"
-```
-
-4. Push to GitHub.
-
-```bash
-git push origin feature/new-feature
-```
-
-5. Create a Pull Request.
-
----
 
 
----
+
 
 ## ⭐ If you found this project useful, please give it a Star!
